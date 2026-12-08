@@ -1,0 +1,245 @@
+{
+  "components": [
+    {
+      "id": "data-science",
+      "version": "1.0.0"
+    },
+    {
+      "id": "dependabot",
+      "version": "1.0.0"
+    },
+    {
+      "id": "dotenv-example",
+      "version": "1.0.0"
+    },
+    {
+      "id": "jupyter",
+      "version": "1.0.0"
+    },
+    {
+      "id": "pre-commit",
+      "version": "1.0.1"
+    },
+    {
+      "id": "pyright",
+      "version": "1.0.0"
+    },
+    {
+      "id": "scientific-python",
+      "version": "1.0.0"
+    },
+    {
+      "id": "github",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata_version": 1,
+  "output": [
+    {
+      "digest": "sha256:a10720f6f50dcdf97ba7b7c019c8c343ba956e4856aa01533dfafc76e3d4c88a",
+      "owner": "foundation",
+      "regeneration": "replace",
+      "target": ".editorconfig"
+    },
+    {
+      "digest": "sha256:4e42f1e0c593fdd893bb552420ccf2d0274832ebbf8324ec9e286b049ceb3e6d",
+      "owner": "component:dotenv-example",
+      "regeneration": "replace",
+      "target": ".env.example"
+    },
+    {
+      "digest": "sha256:373dea2f58df869861b527c087fd1809edf12baf10c0c20941effca0863f9dbc",
+      "owner": "foundation",
+      "regeneration": "replace",
+      "target": ".gitattributes"
+    },
+    {
+      "digest": "sha256:1e2f9ba11f9676151c30600e4fe877cfe7490419c09b5b1aa77aa298b8dad229",
+      "owner": "component:github",
+      "regeneration": "replace",
+      "target": ".github/CODEOWNERS"
+    },
+    {
+      "digest": "sha256:6f2e649eb0b27f2d36bedcf36653553bc39c1fc97ab908148d5056038750c1d8",
+      "owner": "component:github",
+      "regeneration": "replace",
+      "target": ".github/ISSUE_TEMPLATE/bug_report.yml"
+    },
+    {
+      "digest": "sha256:1f103c6a9dd07cd13a9a6f17ace6b813f47747eb9cb7e00488cb2073caaf91bb",
+      "owner": "component:github",
+      "regeneration": "replace",
+      "target": ".github/ISSUE_TEMPLATE/config.yml"
+    },
+    {
+      "digest": "sha256:2142060e1afc1c35cc4760690af5b55a82c2a678529b58cba3e2c4b305820604",
+      "owner": "component:github",
+      "regeneration": "replace",
+      "target": ".github/ISSUE_TEMPLATE/feature_request.yml"
+    },
+    {
+      "digest": "sha256:a6fc11184d27c207c946a931dcf74d99687cbdafe46a5323cd48451839479537",
+      "owner": "component:dependabot",
+      "regeneration": "replace",
+      "target": ".github/dependabot.yml"
+    },
+    {
+      "digest": "sha256:1aabb313617ea373b11694755522f27d6311b11b6455ab0b1b4a2d2f24afea1d",
+      "owner": "component:github",
+      "regeneration": "replace",
+      "target": ".github/pull_request_template.md"
+    },
+    {
+      "digest": "sha256:cc4925e0a4894bad0522ae5bb81d9a39e59e497ef14850091df3c343e0aa6cae",
+      "owner": "component:github",
+      "regeneration": "replace",
+      "target": ".github/workflows/ci.yml"
+    },
+    {
+      "digest": "sha256:a404e05148aa7c36e8bcb8c5e96d98e7d6b9cc4a7ceebfefe7ce2bf412123c96",
+      "owner": "foundation",
+      "regeneration": "replace",
+      "target": ".gitignore"
+    },
+    {
+      "digest": "sha256:cda29087e7e4664995c7e5d413e5728e2952887cf246f1dfef93b16b34b72a5f",
+      "owner": "component:pre-commit",
+      "regeneration": "replace",
+      "target": ".pre-commit-config.yaml"
+    },
+    {
+      "digest": "sha256:02e735b3dfe1c32833eb550b7ff8ffa17f5f2bc3fa1e7bae61a8f5a3883ce398",
+      "owner": "foundation",
+      "regeneration": "replace",
+      "target": ".python-version"
+    },
+    {
+      "digest": "sha256:1a7ab3b47fa382ad5aa334b7b57af96f94c317b52cc9b1f936d949fb044f4de7",
+      "owner": "foundation",
+      "regeneration": "replace",
+      "target": "CONTRIBUTING.md"
+    },
+    {
+      "digest": "sha256:905bef3761f1946689e467453e5dab05fb7bdc3a1c6033000a2c1c2a7c87a646",
+      "owner": "foundation",
+      "regeneration": "replace",
+      "target": "LICENSE"
+    },
+    {
+      "digest": "sha256:99e1ffa16e6796c24e20a4cdb5f5c5dfce42095fbdddd26d728c3a2b6a4fb976",
+      "owner": "foundation",
+      "regeneration": "replace",
+      "target": "README.md"
+    },
+    {
+      "digest": "sha256:b62366bfff8bafa9db41c5f7f6ba29f4b8b3c13726894314c6fa3e75e91799e4",
+      "owner": "foundation",
+      "regeneration": "replace",
+      "target": "SECURITY.md"
+    },
+    {
+      "digest": "sha256:8b86800620d10d97543c6cad5127017d5ab247e5529acf9e0ced6bbafe2ab539",
+      "owner": "component:data-science",
+      "regeneration": "replace",
+      "target": "notebooks/getting-started.ipynb"
+    },
+    {
+      "digest": "sha256:8873b359ee71fd3de63418f59cf3197e97d616e65ed2285bf7e01da4435f71f8",
+      "owner": "foundation",
+      "regeneration": "replace",
+      "target": "pyproject.toml"
+    },
+    {
+      "digest": "sha256:6f885c81d2c9b69da67a95adb979a9cf8485e556bafbb2e8c66f504088ed3c21",
+      "owner": "component:pyright",
+      "regeneration": "replace",
+      "target": "pyrightconfig.json"
+    },
+    {
+      "digest": "sha256:e317ec27dbd7472a81eeeb6e0e24e42cc08a62ab9d514de01e2f3e5897b6b99f",
+      "owner": "component:jupyter",
+      "regeneration": "replace",
+      "target": "scripts/check_notebooks.py"
+    },
+    {
+      "digest": "sha256:9780e3de2d72e1f55ac93ca634409dd70bdda235a7dfa1a56a1ea2bfce70c957",
+      "owner": "component:data-science",
+      "regeneration": "replace",
+      "target": "src/medical_imaging_ml/__init__.py"
+    },
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "owner": "component:data-science",
+      "regeneration": "replace",
+      "target": "src/medical_imaging_ml/py.typed"
+    },
+    {
+      "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "owner": "component:data-science",
+      "regeneration": "replace",
+      "target": "tests/__init__.py"
+    },
+    {
+      "digest": "sha256:a27f0722e2fe3640ed250e34a801ef835aaf900a40e5ac93827168cab626504d",
+      "owner": "component:scientific-python",
+      "regeneration": "replace",
+      "target": "tests/test_scientific_python.py"
+    },
+    {
+      "digest": "sha256:c88976e85541a85b65523b8d54d5738b5fb16934a8c925db2d0ce9d21ae21390",
+      "owner": "component:data-science",
+      "regeneration": "replace",
+      "target": "tests/test_smoke.py"
+    }
+  ],
+  "protocols": {
+    "component_manifest": [
+      1,
+      2,
+      3
+    ],
+    "projectspec": 1
+  },
+  "provider": {
+    "distribution": "forge-template",
+    "version": "0.7.0"
+  },
+  "spec": {
+    "component_options": {
+      "github": {
+        "organisation": "Sandsy09"
+      }
+    },
+    "components": {
+      "archetype": "data-science",
+      "capabilities": [
+        "dependabot",
+        "dotenv-example",
+        "jupyter",
+        "pre-commit",
+        "pyright",
+        "scientific-python"
+      ],
+      "platforms": [
+        "github"
+      ]
+    },
+    "project": {
+      "authors": [],
+      "description": "Machine Learning platform that compares different approaches for medical image classification",
+      "licence": "mit",
+      "name": "medical-imaging-ml",
+      "package_name": "medical_imaging_ml",
+      "repository_name": "medical-imaging-ml"
+    },
+    "protocol_version": 1,
+    "provenance": {
+      "policies": [],
+      "profile": null
+    },
+    "python": {
+      "development": "3.13",
+      "minimum": "3.11"
+    }
+  }
+}
