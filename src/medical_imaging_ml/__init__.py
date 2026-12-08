@@ -1,4 +1,4 @@
-"""Machine Learning platform that compares different approaches for medical image classification."""
+"""Machine Learning for medical image classification."""
 
 from importlib.metadata import PackageNotFoundError, version
 
